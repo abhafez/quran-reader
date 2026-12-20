@@ -1,0 +1,26 @@
+name: Bug · مشكلة
+description: Something does not work · شيء لا يعمل
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? · ماذا حدث، وماذا توقعت؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too? · كيف نكرر المشكلة؟
+      description: For wrong timing, name the reciter, surah and aya. Please do not attach recordings. · لا ترفق تسجيلات من فضلك.
+  - type: input
+    id: system
+    attributes:
+      label: Your system · نظامك
+      placeholder: Fedora, KDE Plasma, Wayland
+  - type: textarea
+    id: output
+    attributes:
+      label: Output · المخرجات
+      description: What `quran-reader` prints when started from a terminal, or the output of `./install.sh`.
+      render: text

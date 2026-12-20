@@ -1,0 +1,24 @@
+name: Mistake in the Quran text · خطأ في نص القرآن
+description: A wrong, missing or badly drawn word · كلمة خاطئة أو ناقصة أو غير واضحة
+labels: [quran text]
+body:
+  - type: dropdown
+    id: riwaya
+    attributes:
+      label: Riwaya · الرواية
+      options: [Hafs · حفص, Warsh · ورش, As-Soosi · السوسي]
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Surah and aya · السورة والآية
+    validations:
+      required: true
+  - type: textarea
+    id: mistake
+    attributes:
+      label: What is shown, and what should it be? · ما المعروض وما الصواب؟
+      description: A screenshot helps, and so does the mushaf you compared with. · صورة الشاشة مفيدة، وكذلك المصحف الذي قارنت به.
+    validations:
+      required: true

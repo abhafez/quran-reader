@@ -1,0 +1,21 @@
+[package]
+name = "quran-reader"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.92"
+description = "Listen to the Quran and follow every word on a second screen"
+repository = "https://github.com/abhafez/quran-reader"
+license = "MIT"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+async-channel = "2.5.0"
+gtk4 = { version = "0.11.5", features = ["v4_14"] }
+libc = "0.2.192"
+ort = "2.0.0-rc.15"
+pango = { version = "0.22.9", features = ["v1_56"] }
+pangocairo = "0.22.9"
+rodio = { version = "0.23.0", default-features = false, features = ["playback", "symphonia-mp3"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"

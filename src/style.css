@@ -1,0 +1,6 @@
+.root { padding: 20px; }
+.heading { font-weight: 600; font-size: 1.1em; }
+.dim { opacity: 0.65; }
+.list { background: transparent; }
+.list row { padding: 10px 12px; border-radius: 8px; }
+.play { min-width: 90px; font-weight: 600; }

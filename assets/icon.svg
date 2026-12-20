@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Quran Reader</title>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2836"/>
+      <stop offset="1" stop-color="#0b0f14"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="url(#night)"/>
+  <!-- cover, then the two pages -->
+  <path d="M128 200C104 184 74 180 38 184V84h180v100c-36-4-66 0-90 16z" fill="#c8912b"/>
+  <path d="M128 188C106 172 80 167 48 170V70c32-3 58 2 80 18z" fill="#f6f1e4"/>
+  <path d="M128 188c22-16 48-21 80-18V70c-32-3-58 2-80 18z" fill="#fffaf0"/>
+  <path d="M128 88v100" stroke="#d9cfb8" stroke-width="3"/>
+  <!-- words, read from the right; the gold one is being recited -->
+  <g fill="none" stroke-width="11" stroke-linecap="round">
+    <g stroke="#26323f">
+      <path d="M192 92q-10-1-20 0"/>
+      <path d="M152 96q-5 2-10 4"/>
+    </g>
+    <path d="M192 119q-25-2-48 6" stroke="#f0a818" stroke-width="15"/>
+    <g stroke="#b9b4a6">
+      <path d="M192 146q-8-1-16 0"/>
+      <path d="M156 149q-7 2-14 5"/>
+      <path d="M114 100q-7-4-14-5"/>
+      <path d="M80 92q-8-1-16 0"/>
+      <path d="M114 126q-22-9-50-7"/>
+      <path d="M114 154q-6-3-12-5"/>
+      <path d="M82 146q-9-1-18 0"/>
+    </g>
+  </g>
+</svg>

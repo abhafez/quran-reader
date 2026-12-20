@@ -1,0 +1,10 @@
+name: Idea · اقتراح
+description: Something you would like it to do · شيء تتمنى أن يفعله البرنامج
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would it help you do? · بماذا سيفيدك؟
+    validations:
+      required: true
